@@ -6,7 +6,7 @@ Na ODuo Assessoria, desenvolvi 60+ projetos web — entre landing pages, sites i
  
 Formação complementar em Gestão de Projetos (MBA) que agrega visão estratégica ao desenvolvimento. Focado em soluções digitais orientadas a resultado.
  
-Stack: React.js · Node.js · JavaScript · PHP · PostgreSQL · N8N · Git / GitHub · REST APIs · HTML / CSS
+Stack: React.js · Node.js · JavaScript ·  · Postgres · Docker · CI/CD · APIs REST · Git / GitHub
 
 Contato: <br>
 📞 (19) 98138-6574 <br>
